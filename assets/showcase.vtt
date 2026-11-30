@@ -1,0 +1,33 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:03.100
+Super Mario 64: Shindou Plus v3.3 PVM Edition.
+Exact patch compared against stock USA in software emulation.
+
+00:00:03.100 --> 00:00:04.933
+The stock game uses 320 × 240p. Shindou Plus retains
+240p and doubles horizontal samples, with a sharp rumble badge.
+
+00:00:04.933 --> 00:00:07.467
+The same new-file selection: the stock game plays Peach’s opening;
+the patch goes directly to the castle grounds.
+
+00:00:07.467 --> 00:00:11.967
+The patched HUD starts hidden. Hold Z and tap D-pad Left
+to restore it; repeat the chord to hide it again.
+
+00:00:11.967 --> 00:00:17.400
+Natural underwater damage reveals only Mario’s power meter.
+Further damage restarts the three-second timer.
+
+00:00:17.400 --> 00:00:25.667
+The pause overlay shows configurable performance and camera modes,
+an optional frame meter, and selectable native Shindou rumble profiles.
+
+00:00:25.667 --> 00:00:32.600
+While paused, hold L and R and press Z.
+The repaired shortcut returns to the Mario-face title.
+
+00:00:32.600 --> 00:00:37.600
+Apply the BPS to your clean USA ROM. Use 8 MiB and normal 4:3 framing.
+Physical MiSTer, PVM and Rumble Pak testing is separate.
