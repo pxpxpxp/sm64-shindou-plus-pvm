@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="description" content="A CRT-focused Super Mario 64 Shindou Plus patch with progressive 240p output and a toggleable HUD.">
-<title>SM64 Shindou Plus · PVM 240p</title>
+<title>SM64 Shindou Plus · PVM 240p and H480</title>
 <link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="top wrap">
 <a class="brand" href="#top"><span class="status" aria-hidden="true"></span> SHINDOU PLUS / PVM</a>
-<nav aria-label="Main"><a href="#features">Features</a><a href="#showcase">Showcase</a><a href="#install">Install</a></nav>
+<nav aria-label="Main"><a href="#changelog">Changelog</a><a href="#showcase">Showcase</a><a href="#install">Install</a></nav>
 </header>
 <main id="main">
 <section class="hero wrap" id="top">
@@ -25,7 +25,7 @@
 <div class="tube" aria-hidden="true">
 <svg viewBox="0 0 320 240" xmlns="http://www.w3.org/2000/svg" shape-rendering="crispEdges">
  <defs><pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M0 0H16M0 0V16" fill="none" stroke="#1c3239" stroke-width="1"/></pattern></defs>
- <rect x="0" y="0" width="320" height="240" fill="#111c25"/><rect width="320" height="240" fill="url(#grid)"/>
+ <rect x="0" y="0" width="640" height="480" fill="#111c25"/><rect width="640" height="480" fill="url(#grid)"/>
  <path d="M16 32V16H32M288 16H304V32M16 208V224H32M288 224H304V208" fill="none" stroke="#92f2bf" stroke-width="2"/>
  <path d="M160 36l19 52 56 3-45 34 15 55-45-31-45 31 15-55-45-34 56-3z" fill="#ec9a3d" stroke="#ffd679" stroke-width="3"/>
  <path d="M160 43l-14 51-50 2 40 30-13 44 37-26 37 26-13-44 40-30-50-2z" fill="#ffd679"/>
@@ -33,7 +33,7 @@
  <path d="M116 194h88M102 202h116" fill="none" stroke="#ec9a3d" stroke-width="2"/>
 </svg>
 </div>
-<figcaption><span><i class="status"></i> PROGRESSIVE</span><span>640 × 240 &nbsp;·&nbsp; 4:3</span></figcaption>
+<figcaption><span><i class="status"></i> ILLUSTRATION</span><span>240p CRT EDITION</span></figcaption>
 </figure>
 </section>
 <section id="features" class="wrap block">
@@ -46,13 +46,30 @@
 </section>
 <section id="showcase" class="wrap block">
 <p class="eyebrow"><span>03</span> / STOCK VS. PATCHED</p><h2>The comparison.</h2>
+<div class="still-grid" aria-label="Emulator stills from Castle Grounds">
+<figure><img src="assets/mario-stock-castle.webp" width="640" height="480" alt="Stock Mario facing Peach’s castle with the standard HUD" loading="lazy"><figcaption><strong>Stock USA</strong><span>320 × 240p · Standard HUD</span></figcaption></figure>
+<figure><img src="assets/mario-pvm-castle.webp" width="640" height="480" alt="Shindou Plus Mario facing Peach’s castle with the HUD hidden" loading="lazy"><figcaption><strong>PVM HUD Toggle</strong><span>640 × 240p · HUD hidden</span></figcaption></figure>
+<figure><img src="assets/mario-hq-castle.webp" width="640" height="480" alt="The separate H480 E06 480i build at Castle Grounds" loading="lazy"><figcaption><strong>H480 E06 HUD Toggle</strong><span>640 × 480i · Separate branch</span></figcaption></figure>
+</div>
+<p class="media-note">Real emulator stills. Both are fitted to 4:3, so the web image size is not the game’s output resolution. Capture logs verify the two progressive modes and the interlaced H480 mode. Nearby viewpoints, not a pixel-aligned test. Stills cannot show interlace flicker. <a href="SHOWCASE_EVIDENCE.md">Read the capture notes</a>.</p>
 <div class="showcase" id="video" data-deck><div class="video-screen"><video controls playsinline preload="metadata" poster="assets/showcase_poster.jpg" aria-label="Super Mario 64 stock vs. PVM 240p HUD-toggle gameplay"><source src="assets/SM64_Shindou_Plus_v3_3_PVM_Showcase.mp4" type="video/mp4"><track src="assets/showcase.vtt" kind="captions" srclang="en" label="English">Your browser does not support the video player.</video></div><div class="deck-controls" hidden><div class="deck-head"><strong>CASTLE REPLAY DECK</strong><button type="button" data-scanlines aria-pressed="false">Scanlines: off</button></div><div class="chapter-bar" aria-label="Video chapters"><button type="button" data-chapter="0">Press Start</button><button type="button" data-chapter="3.1">CRT clarity</button><button type="button" data-chapter="4.93">Skip the intro</button><button type="button" data-chapter="7.47">Show / hide HUD</button><button type="button" data-chapter="11.97">Take a hit</button><button type="button" data-chapter="17.4">Pause options</button><button type="button" data-chapter="25.67">Save &amp; return</button></div><p class="deck-status" role="status"></p></div><p class="media-note">Actual gameplay captured in software emulation. Scanlines are an optional display overlay for this page. <a href="SHOWCASE_EVIDENCE.md">Capture notes</a>.</p></div>
 </section>
+<section id="changelog" class="wrap block">
+<p class="eyebrow"><span>04</span> / STOCK ROM CHANGELOG</p><h2>What the patch changes.</h2>
+<div class="cards">
+<article><small>PICTURE</small><h3>Twice the horizontal samples</h3><ul><li>640 × 240 progressive H2X output instead of stock 320 × 240p, still presented at 4:3.</li><li>Sharp, point-sampled Rumble Pak badge on the Mario-face title screen.</li><li>Uses the Expansion Pak or an 8 MB setup.</li></ul></article>
+<article><small>PLAY</small><h3>HUD, camera and input</h3><ul><li>Gameplay HUD starts hidden; hold Z and tap D-pad Left to toggle once per press.</li><li>When hidden, only the power meter returns after damage. More damage restarts the roughly three-second timer.</li><li>Original or Smooth Camera and modern-controller dead-zone adjustments.</li><li>Original, Balanced and Maximum performance settings, plus optional frame meter.</li></ul></article>
+<article><small>QUALITY OF LIFE</small><h3>Rumble, skips and saves</h3><ul><li>Shindou-style rumble and the NSME03 MiSTer auto-rumble identifier; Authentic, Enhanced and Strong profiles.</li><li>Opening sequence and Princess dialogue skips.</li><li>Selected Shindou gameplay fixes; backward long jumps deliberately retained.</li><li>120-star title indicator.</li><li>Paused L + R + Z saves and returns to the front screen. The repair clears stale pause state that could leave the screen black.</li></ul></article>
+</div>
+<p class="media-note">The HUD overlay and save/return repair are project changes. The other enhancements are inherited from the recovered v3.3 branch. Not every inherited change was independently replayed, and physical rumble and PVM output were not measured. <a href="https://github.com/pxpxpxp/sm64-shindou-plus-pvm/blob/main/CHANGES.md">Full known changelog and evidence</a>.</p>
+</section>
 <section id="install" class="wrap block">
-<p class="eyebrow"><span>04</span> / PATCH &amp; PLAY</p><h2>Start with a clean ROM.</h2>
+<p class="eyebrow"><span>05</span> / PATCH &amp; PLAY</p><h2>Start with a clean ROM.</h2>
 <div class="install">
 <ol><li>Use your own clean US big-endian <code>.z64</code> dump. Verify the source hash.</li><li>Apply the BPS with a compatible patcher. Save the output as a separate file.</li><li>Use the Expansion Pak or an 8 MB configuration. Back up your save before testing.</li><li>On MiSTer, use the N64 core’s normal Z and directional-pad mapping.</li></ol>
-<div class="checksum"><small>EXPECTED SOURCE SHA‑1</small><code>9bef1128717f958171a4afac3ed78ee2bb4e86ce</code><p id="download"><a href="patches/SM64_Shindou_Plus_v3_3_PVM_240p_HUD_Toggle.bps" download>Download the BPS patch</a> · 754 KB. No ROM is distributed here.</p></div>
+<div class="checksum"><small>EXPECTED SOURCE SHA‑1</small><code>9bef1128717f958171a4afac3ed78ee2bb4e86ce</code><p id="download"><a href="patches/SM64_Shindou_Plus_v3_3_PVM_240p_HUD_Toggle.bps" download>Download 640 × 240p PVM BPS</a> · 754 KB</p>
+<p><a href="patches/SM64_H480_E06_LRZ_HQ_480i_HUD_Toggle.bps" download>Download 640 × 480i H480 E06 BPS</a> · 763 KB</p>
+<p>Choose one patch and apply it directly to your clean ROM. H480 E06 is experimental and interlaced, not 480p. It has native rumble, opening skip, L + R + Z save/return and the HUD toggle, but not the v3.3 title badge or custom performance and rumble profiles. No ROMs are distributed.</p></div>
 </div>
 </section>
 </main>
