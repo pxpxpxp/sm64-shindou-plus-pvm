@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="A CRT-focused Super Mario 64 Shindou Plus patch with progressive 240p output and a toggleable HUD.">
+<title>SM64 Shindou Plus · PVM 240p</title>
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top wrap">
+<a class="brand" href="#top"><span class="status" aria-hidden="true"></span> SHINDOU PLUS / PVM</a>
+<nav aria-label="Main"><a href="#features">Features</a><a href="#showcase">Showcase</a><a href="#install">Install</a></nav>
+</header>
+<main id="main">
+<section class="hero wrap" id="top">
+<div>
+<p class="eyebrow"><span>01</span> / CRT EDITION</p>
+<h1>Super Mario 64<span>Shindou Plus</span></h1>
+<p class="deck">Native 240p-class output for a CRT, with a HUD you can put away when it’s time to explore.</p>
+<div class="actions"><a class="button primary" href="#install">Get the patch</a><a class="button" href="#showcase">See the comparison</a></div>
+</div>
+<figure class="display">
+<div class="tube" aria-hidden="true">
+<svg viewBox="0 0 320 240" xmlns="http://www.w3.org/2000/svg" shape-rendering="crispEdges">
+ <defs><pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M0 0H16M0 0V16" fill="none" stroke="#1c3239" stroke-width="1"/></pattern></defs>
+ <rect x="0" y="0" width="320" height="240" fill="#111c25"/><rect width="320" height="240" fill="url(#grid)"/>
+ <path d="M16 32V16H32M288 16H304V32M16 208V224H32M288 224H304V208" fill="none" stroke="#92f2bf" stroke-width="2"/>
+ <path d="M160 36l19 52 56 3-45 34 15 55-45-31-45 31 15-55-45-34 56-3z" fill="#ec9a3d" stroke="#ffd679" stroke-width="3"/>
+ <path d="M160 43l-14 51-50 2 40 30-13 44 37-26 37 26-13-44 40-30-50-2z" fill="#ffd679"/>
+ <path d="M147 101v21m26-21v21" fill="none" stroke="#333229" stroke-width="5"/>
+ <path d="M116 194h88M102 202h116" fill="none" stroke="#ec9a3d" stroke-width="2"/>
+</svg>
+</div>
+<figcaption><span><i class="status"></i> PROGRESSIVE</span><span>640 × 240 &nbsp;·&nbsp; 4:3</span></figcaption>
+</figure>
+</section>
+<section id="features" class="wrap block">
+<p class="eyebrow"><span>02</span> / WHAT CHANGED</p><h2>A cleaner view of the castle.</h2>
+<div class="cards">
+<article><small>VIDEO</small><h3>Built for 240p</h3><p>The PVM branch uses 640×240 progressive video timing. The signal is intended for a 4:3 display, not a 640×480 feed downscaled by the monitor.</p></article>
+<article><small>CONTROLS</small><h3>Hide or restore the HUD</h3><p>The game starts with the HUD hidden. Hold <kbd>Z</kbd> and tap <kbd>D-pad Left</kbd> to show or hide it. Taking damage briefly shows only the power meter for about three seconds.</p></article>
+<article><small>BASE BUILD</small><h3>Shindou Plus v3.3</h3><p>The base PVM build includes Shindou rumble support, performance options, a camera option, a frame meter and a sharp Rumble Pak badge. Pause, hold <kbd>L</kbd> + <kbd>R</kbd> and tap <kbd>D-pad Right</kbd> to cycle rumble modes.</p></article>
+</div>
+</section>
+<section id="showcase" class="wrap block">
+<p class="eyebrow"><span>03</span> / STOCK VS. PATCHED</p><h2>The comparison.</h2>
+<div class="showcase" id="video"><p>Gameplay comparison pending capture of the exact release. The illustration above is not gameplay footage.</p></div>
+</section>
+<section id="install" class="wrap block">
+<p class="eyebrow"><span>04</span> / PATCH &amp; PLAY</p><h2>Start with a clean ROM.</h2>
+<div class="install">
+<ol><li>Use your own clean US big-endian <code>.z64</code> dump. Verify the source hash.</li><li>Apply the BPS with a compatible patcher. Save the output as a separate file.</li><li>Use the Expansion Pak or an 8 MB configuration. Back up your save before testing.</li><li>On MiSTer, use the N64 core’s normal Z and directional-pad mapping.</li></ol>
+<div class="checksum"><small>EXPECTED SOURCE SHA‑1</small><code>9bef1128717f958171a4afac3ed78ee2bb4e86ce</code><p id="download"><a href="patches/SM64_Shindou_Plus_v3_3_PVM_240p_HUD_Toggle.bps" download>Download the BPS patch</a> · 754 KB. No ROM is distributed here.</p></div>
+</div>
+</section>
+</main>
+<footer class="wrap"><p>Unofficial fan project. <a href="https://github.com/pxpxpxp/sm64-shindou-plus">Shindou Plus upstream</a> · Super Mario 64 © Nintendo.</p><a href="#top">Back to top ↑</a></footer>
+</body>
+</html>
