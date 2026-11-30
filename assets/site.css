@@ -14,3 +14,22 @@
 .cards ul{margin:.65rem 0 0;padding-left:1.05rem}
 .cards li+li{margin-top:.55rem}
 @media(max-width:680px){.still-grid{grid-template-columns:1fr}}
+
+/* Castle Grounds palette. Leave game media and the optional CRT effect untouched. */
+:root{color-scheme:light;--ground:#fff8e7;--panel:#fffdf5;--edge:#d9c9a8;--ink:#17294b;--dim:#344862;--mint:#0d6451;--gold:#ffe083}
+body{background:repeating-linear-gradient(0deg,transparent 0 31px,#ae8f6111 31px 32px),var(--ground);overflow-x:clip}
+.top{background:#142b52;color:#fff9df;border:0;box-shadow:0 0 0 100vmax #142b52;clip-path:inset(0 -100vmax)}
+.brand,.top nav a{color:#fff9df}.brand .status{width:auto;height:auto;background:none;margin-right:.3em;box-shadow:none;color:#ffdb61;font-size:1.15em}
+.top nav a:hover{color:#ffdb61;text-decoration:underline}
+.hero{position:relative;isolation:isolate;color:#152c52}
+.hero::before{content:"";position:absolute;inset:0 calc(50% - 50vw);z-index:-1;background:radial-gradient(ellipse 100px 34px at 15% 22%,#e9f8ff 77%,transparent 80%),radial-gradient(ellipse 125px 34px at 81% 12%,#e9f8ff 77%,transparent 80%),linear-gradient(180deg,#75c5f7,#d6f4fc 83%,#93cf72 83%,#72b950)}
+.hero h1{text-shadow:2px 2px #f4fbff}.hero h1 span{color:#a71932;text-shadow:2px 2px #fff9df}.hero .deck{color:#183e5a;background:#e9f7f9ea;padding:.55rem .7rem;border-left:4px solid #2b77b0}
+.hero .eyebrow span,.block .eyebrow span{color:#8a4d10}.button{border:2px solid #193451;background:#fff9e7;color:#193451;box-shadow:3px 3px #193451}.button.primary{background:#ffdc62;color:#17294b}
+.button:hover{background:#ffe681}.button:active{transform:translate(2px,2px);box-shadow:1px 1px #193451}
+.display{background:#d83c4e;border:3px solid #79233c;box-shadow:6px 6px #79233c,0 14px 30px #15345555}.display figcaption{color:#fff9df}.display .status{background:#ffda60;box-shadow:none}
+.tube:after{display:none}.block{border-top:4px solid #cfb993}.block h2{color:#182f55}.cards article,.checksum{border:2px solid #d2bd98;box-shadow:4px 4px #e6d5b2}
+.cards article{border-top:5px solid #2775aa}.cards article:nth-child(2){border-top-color:#b52a42}.cards article:nth-child(3){border-top-color:#278551}.cards a{display:inline-block;margin-top:.7rem;font-weight:750}
+.showcase{background:#fffdf5;border:2px solid #d2bd98}.still-grid figure{border:2px solid #d2bd98;background:#fffdf5}.still-grid figcaption span{color:#344862}.checksum code{color:#7b3315}.checksum p+p{margin-top:.65rem}
+kbd{display:inline-block;padding:0 .22rem;border:1px solid #d2bd98;background:#f4e8d1;color:#102a46}
+a:focus-visible{outline-color:#1269ad}.top a:focus-visible,.deck-controls button:focus-visible{outline-color:#ffdb61}
+@media(max-width:720px){.hero::before{background:linear-gradient(180deg,#75c5f7,#d6f4fc 91%,#93cf72 91%,#72b950)}}
